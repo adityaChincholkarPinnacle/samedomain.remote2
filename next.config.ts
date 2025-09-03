@@ -18,11 +18,5 @@ module.exports = {
     return config;
   },
 
- 
-  experimental:{
-    esmExternals:false,
-  },
-
   output:"standalone",
 };
-
